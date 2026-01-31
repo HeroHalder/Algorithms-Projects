@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" xmlns:fx="http://javafx.com/fxml" fx:controller="phonebook.PhonebookController" alignment="CENTER" style="-fx-padding: 20;">
+    <TextField fx:id="nameField" promptText="Name"/>
+    <TextField fx:id="numberField" promptText="Number"/>
+    <TextField fx:id="searchField" promptText="Search by Name/Number"/>
+    
+    <HBox spacing="10">
+        <Button text="Add Contact" onAction="#addContact"/>
+        <Button text="Search" onAction="#searchContact"/>
+        <Button text="Delete" onAction="#deleteContact"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Button text="Display All" onAction="#displayAllContacts"/>
+        <Button text="Recently Added" onAction="#viewRecentlyAdded"/>
+    </HBox>
+
+    <TextArea fx:id="displayArea" prefRowCount="10" editable="false"/>
+</VBox>

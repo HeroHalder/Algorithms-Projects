@@ -1,0 +1,7 @@
+com\mycompany\phonebookappds\SystemInfo.class
+module-info.class
+phonebook\MainApp.class
+com\mycompany\phonebookappds\App.class
+phonebook\Contact.class
+phonebook\PhonebookController.class
+phonebook\DataStructures.class
